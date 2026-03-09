@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shri Ram Janki Marble</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+    }
+
+    header {
+        background: #1f2c38;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        background: #2c3e50;
+        text-align: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: white;
+        margin: 10px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    nav a:hover {
+        color: #f39c12;
+    }
+
+    .hero {
+        height: 350px;
+        background: url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c") center/cover;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    }
+
+    .section {
+        padding: 40px;
+        text-align: center;
+    }
+
+    .products {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .card {
+        background: white;
+        width: 250px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        border-radius: 5px;
+        overflow: hidden;
+        transition: transform 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .card h3 {
+        margin: 10px 0;
+        color: #333;
+    }
+
+    .card p {
+        padding: 0 10px 15px;
+        color: #666;
+        font-size: 0.9em;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 5px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .about {
+        background: white;
+        max-width: 800px;
+        margin: 0 auto;
+        border-radius: 8px;
+    }
+
+    .contact {
+        background: #e9ecef;
+    }
+
+    .contact-info {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .contact-item {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    footer {
+        background: #1f2c38;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Shri Ram Janki Marble</h1>
+    <p>Premium Quality Marble & Granite</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Exquisite Marble Solutions</h1>
+    <p>Transforming spaces with elegance and durability</p>
+</div>
+
+<section class="section products" id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1596464502478-1420e0274236?auto=format&fit=crop&w=400&q=80" alt="White Marble">
+            <h3>White Marble</h3>
+            <p>Classic white marble perfect for flooring and countertops.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1618221639257-25c074222223?auto=format&fit=crop&w=400&q=80" alt="Black Granite">
+            <h3>Black Granite</h3>
+            <p>Durable and sleek black granite for modern interiors.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=400&q=80" alt="Green Marble">
+            <h3>Green Marble</h3>
+            <p>Exotic green marble to add a touch of nature to your home.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section gallery" id="gallery">
+    <h2>Project Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=400&q=80" alt="Marble Floor">
+        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=400&q=80" alt="Kitchen Countertop">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=400&q=80" alt="Bathroom Vanity">
+        <img src="https://images.unsplash.com/photo-1600585154229-587884445302?auto=format&fit=crop&w=400&q=80" alt="Staircase">
+    </div>
+</section>
+
+<section class="section about" id="about">
+    <h2>About Us</h2>
+    <p>Shri Ram Janki Marble has been serving customers with the finest quality stones for over 20 years. We specialize in sourcing the best marble and granite from quarries across the globe to bring you the best designs for your home and office.</p>
+</section>
+
+<section class="section contact" id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+        <div class="contact-item">
+            <h3>Address</h3>
+            <p>123 Marble Market,<br>Industrial Area, City - 400001</p>
+        </div>
+        <div class="contact-item">
+            <h3>Phone</h3>
+            <p>+91 98765 43210<br>+91 12345 67890</p>
+        </div>
+        <div class="contact-item">
+            <h3>Email</h3>
+            <p>info@shriramjankimarble.com</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2023 Shri Ram Janki Marble. All rights reserved.</p>
+</footer>
+
+</body>
+</html> ram-jankin-marble.html
